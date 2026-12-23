@@ -1,0 +1,106 @@
+{
+  "id": "nvidia/GEAR-SONIC",
+  "sha": "6733128a3d8a523b1418b06bca3cdf61c8b0987f",
+  "siblings": [
+    {
+      "rfilename": "bones_seed_smpl/bones_seed_smpl.tar.part_aa",
+      "blobId": "fccab5b506ea5c498fa5cc3ae34dae26d146c16b",
+      "size": 5368709120,
+      "lfs": {
+        "sha256": "a5ce6c2326d022696d12597f0e865e119711e9bba5e97e32dddd10778aaa194b",
+        "size": 5368709120,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "bones_seed_smpl/bones_seed_smpl.tar.part_ab",
+      "blobId": "dd8665e0f149db56a0d595adeee959d243e99383",
+      "size": 5368709120,
+      "lfs": {
+        "sha256": "7bff9ff9e213840d64beccdd8a05dd96439e1dbc860f33b017ef1ec3e96840a5",
+        "size": 5368709120,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "bones_seed_smpl/bones_seed_smpl.tar.part_ac",
+      "blobId": "183ee451c31504da97d2abb37b57a71a5592e0b2",
+      "size": 5368709120,
+      "lfs": {
+        "sha256": "84b165cf255091dfb1b9c6b522d5f3de9b294b7ed471d06b5217cea5b453ca4d",
+        "size": 5368709120,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "bones_seed_smpl/bones_seed_smpl.tar.part_ad",
+      "blobId": "ac3099dc6641a717cce455ef0e4d6f369a9797d4",
+      "size": 5368709120,
+      "lfs": {
+        "sha256": "fb076d054c0741df89d68857f3e9f8a961fd3e33ef297146a367abbd11fe4ee3",
+        "size": 5368709120,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "bones_seed_smpl/bones_seed_smpl.tar.part_ae",
+      "blobId": "84562ec0ffefd3db8fca52352e825ad2d3d91854",
+      "size": 5368709120,
+      "lfs": {
+        "sha256": "c2609880b56e20ebfb364fb98f8e4d5e0d810c5037f60d97c9f545ea2312a7a9",
+        "size": 5368709120,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "bones_seed_smpl/bones_seed_smpl.tar.part_af",
+      "blobId": "3e1c603abacb457485c9f3e7b1b185fc4fff434b",
+      "size": 5368709120,
+      "lfs": {
+        "sha256": "18e9046a9573aefe4d66d3b7b9857da5ecb3c1374259739758e0109330d2cf7c",
+        "size": 5368709120,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "bones_seed_smpl/bones_seed_smpl.tar.part_ag",
+      "blobId": "669c306ac9e29e63ab93268c8916b22ff472f1ed",
+      "size": 88299520,
+      "lfs": {
+        "sha256": "5787aa6214657c4a01bb1d1c2073dba192157edac6288f95e5f4773eb5d5ed53",
+        "size": 88299520,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "sample_data/smpl_filtered/walk_forward_amateur_001__A001.pkl",
+      "blobId": "d611723f9eac22306f1fdb784f2daf4f06629eac",
+      "size": 1332088,
+      "lfs": {
+        "sha256": "f31a00cd23cedb9b6cc50805d912276234a35a40678529d726df3b1dec3682d8",
+        "size": 1332088,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "sample_data/smpl_filtered/walk_forward_amateur_001__A001_M.pkl",
+      "blobId": "28c0811a77b160ed6c3b25051443a66f9e36b074",
+      "size": 1334472,
+      "lfs": {
+        "sha256": "49cbf3c604f78952474d3bcecb6bbc0b4a136eab78dc3ab8580869594383bb4f",
+        "size": 1334472,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "sonic_v1_1/last.pt",
+      "blobId": "4a58942501970af962b3ae4919a33ef85fce5b24",
+      "size": 1138314059,
+      "lfs": {
+        "sha256": "af24831ae59424a0cf92cb56e9bb6dc1a59ab859fd055ba13187e9e6f0a59f43",
+        "size": 1138314059,
+        "pointerSize": 135
+      }
+    }
+  ]
+}

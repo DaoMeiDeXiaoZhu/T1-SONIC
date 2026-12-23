@@ -1,0 +1,2 @@
+smplx @ https://codeload.github.com/ZhengyiLuo/smplx/tar.gz/a5b8e4ac14f79f3f33fd2cf2a16e6f507146b813#sha256=90ce711346ff59752691836510e91a7b68f54db0088533e8e54f6c0f932a2c65
+smpl_sim @ https://codeload.github.com/ZhengyiLuo/SMPLSim/tar.gz/b5c08720503ad5fff64050c4d289c42d947fcf8d#sha256=58b4d3896c08d40022effa9bf1f2e8c8000a80d09862894fd94d5b949260e54b

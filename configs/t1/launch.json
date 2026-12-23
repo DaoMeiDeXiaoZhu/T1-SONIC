@@ -1,0 +1,23 @@
+{
+  "upstream": "1e1ec4f5f27e6c3e03048f693bd7c60cce04afda",
+  "hf": "6733128a3d8a523b1418b06bca3cdf61c8b0987f",
+  "env": "TRAIN_PY",
+  "official": "manager/universal_token/all_modes/sonic_v1_1",
+  "gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "envs_per_gpu": 4096,
+  "checkpoint": "checkpoints/official/sonic_v1_1/last.pt",
+  "data": "datasets/paired/train",
+  "smpl": "datasets/smpl_filtered",
+  "splits": {
+    "train": 127066,
+    "test": 1262,
+    "historical": 661,
+    "val": 1289,
+    "missing": 5779
+  }
+}

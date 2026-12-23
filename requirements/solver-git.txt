@@ -1,0 +1,2 @@
+jaxls @ https://codeload.github.com/brentyi/jaxls/tar.gz/50a58be88c5ef74532f09e3f55268b4f02c490e3#sha256=19b2fab3dda1bd1e8af2c02e82bbb4ca4e7b20fd2ed57e02621178fae86a7c41
+pyroki @ https://codeload.github.com/chungmin99/pyroki/tar.gz/388e43e1fc0d0ee382968d3dd72970fd62a0450c#sha256=e0296902b43b3eb4ae712e78046e185d87e59c858e2a69d305cbd8e6a7a234a7
